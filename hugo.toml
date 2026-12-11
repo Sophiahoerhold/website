@@ -14,7 +14,7 @@ disableKinds = ["taxonomy", "RSS"]
 
 [params]
   name = "Sophia Hörhold"
-  roles = ["Moderatorin", "Journalistin", "Host"]
+  roles = ["Moderatorin", "Journalistin", "Host", "Bildungsarbeit"]
   city = "Berlin"
   email = "hallo@sophiahoerhold.de"
   booking = "Booking über Agentur Musterfrau, +49 30 000 000 00"
