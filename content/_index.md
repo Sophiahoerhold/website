@@ -10,8 +10,10 @@ ueberschriften:
   stimmen: Das sagen Andere über mich
 ---
 
-Ich bin Journalistin, Moderatorin und Bildungreferentin aus Berlin. Eigentlich habe ich mal Kulturwirtschaft und Romanistik studiert. Heute arbeite ich in verschiedenen Kontexten, immer zwischen Medien, Kultur und Bildung. Mal moderiere ich Panels oder Veranstaltungen, mal schreibe ich über ein Thema, über das ich gestolpert bin oder fasse in einem Podcast eine spannende Studie zusammen. Mal gebe ich mein Wissen in einem Workshop weiter.  
+Ich bin Journalistin und Moderatorin aus Berlin. Eigentlich habe ich mal Kulturwirtschaft und Romanistik studiert. Heute arbeite ich in unterschiedlichen Kontexten, immer zwischen Medien, Kultur und Bildung. Als freie Journalistin und Moderatorin beschäftigen mich vor allem soziale Gerechtigkeit, Vielfalt und Gleichberechtigung. Ich setze mich gern für queere Themen und feministische Belange ein. Ich moderiere Paneltalks und Veranstaltungen, schreibe Texte oder Podcaste 
 
-Privat begeistere ich mich für nerdiges Sprachwissen und queere Popkultur oder reise - wenn Zeit und Geld grade reichen – um die halbe Welt. PodienvFestivals oder Fachtagungen, präsentiert ein Kulturmagazin im Fernsehen und arbeitet als Autorin für Hörfunk und Online.Als freie Journalistin und Moderatorin beschäftigen mich vor allem soziale Gerechtigkeit, Vielfalt und Gleichberechtigung.  Ich setze mich gern für queere Themen und feministische Belange ein. 
+AUßerdem arbeite ich als Bildungreferentin in verschiedenen Bereichen. Ob Workshops zu geschlechtlicher und sexueller Vielfalt oder Führugnen über Berliner Stadtgeschichte. Ich mag es, Wissen, das ich mir slebst ageeignet habe, weiterzugeben. 
 
-Ich moderiere auf Deutsch, Englisch, Französisch und Italienisch.
+Privat begeistere ich mich für nerdiges Sprachwissen und queere Popkultur oder reise - wenn Zeit und Geld es grade erlauben – um die halbe Welt.  
+
+Ich arbeite auf Deutsch, Englisch, Französisch und Italienisch.

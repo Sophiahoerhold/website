@@ -1,11 +1,11 @@
 ---
-title: re:publica, Stage 2
-sender: re:publica Berlin
-jahr: 2024
-format: Livestream, Panel
+title: Sprechen vor der Kamera
+sender: KiT 
+jahr: Juni 2026
+format: Workshop
 rolle: Moderation
 bild: /img/still-6.svg
-kategorien: [Moderation]
+kategorien: [Bildungsarbeit]
 weight: 6
 ---
 

@@ -5,9 +5,7 @@ title: Impressum
 Angaben gemäß § 5 DDG
 
 Sophia Hörhold  
-Musterstraße 1  
-04109 Leipzig
+Kopenhagener Straße 72
+13407 Berlin
 
 E-Mail: hallo@sophiahoerhold.de
-
-*Platzhalter. Bitte vor Veröffentlichung vollständig ausfüllen.*
