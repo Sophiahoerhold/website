@@ -1,5 +1,5 @@
 ---
-title: Gewalt in queeren Beziehungen: Wie müssenendlich darüber sprechen!
+title: Gewalt in queeren Beziehungen - Wir müssen endlich darüber sprechen!
 sender: Lila Podcast
 jahr: 2026
 format: Podcast

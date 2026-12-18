@@ -1,6 +1,6 @@
 ---
 title: Sprechen vor der Kamera
-sender: KiT 
+sender: Karsruhe Institute of Technology (KIT)
 jahr: Juni 2026
 format: Workshop
 rolle: Moderation
