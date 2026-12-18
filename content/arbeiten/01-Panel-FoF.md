@@ -1,5 +1,5 @@
 ---
-title: Von der Quote zur Kultur: Brauchen Festivals noch VOrgaben für Geschlechtergerechtigkeit? 
+title: Von der Quote zur Kultur\: Brauchen Festivals noch VOrgaben für Geschlechtergerechtigkeit? 
 sender: Future of Festivals
 jahr: 2026
 format: Panel
